@@ -16,6 +16,6 @@ Send ether to mine, send 0 eth to redeem. Gas should be about 400000 on Ropsten.
 转以太到合约开始挖矿，转 0ETH 到合约可以赎回。Gas 设置为 400000。
 
 ## Resources
-1. `[玩转以太坊(Ethereum)的测试网络](https://zhuanlan.zhihu.com/p/29010231)`
+1. `[玩转以太坊的测试网络](https://zhuanlan.zhihu.com/p/29010231)`
 2. [Faucet#1](https://bitshuo.com/topic/59959a3647d07a176dc6e09d)
 3. [Faucet#2](http://faucet.ropsten.be:3001/)
